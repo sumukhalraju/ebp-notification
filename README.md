@@ -2,8 +2,8 @@
 
 Checks CME 4H candles (and optional H7 session candles) for configured symbols and sends Telegram / Discord alerts when:
 
-- current low < previous low **and** current close > previous open
-- current high > previous high **and** current close < previous open
+- bullish: current low < previous low **and** current close above the previous body (the higher of the previous open and close)
+- bearish: current high > previous high **and** current close below the previous body (the lower of the previous open and close)
 
 Requires **Node.js 18+**.
 
